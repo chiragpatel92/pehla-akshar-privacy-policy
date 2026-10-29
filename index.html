@@ -1,394 +1,309 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy — PehlaAkshar</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — ABCD Kids (Pehla Akshar)</title>
+<meta name="description" content="Privacy Policy for ABCD Kids – Phonics Learning (Pehla Akshar), a free phonics app for children aged 4–7 by Xaylon Labs.">
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
-    font-size: 16px;
-    line-height: 1.75;
-    color: #2D2D2D;
-    background: #FFFFFF;
-    padding: 0;
+  :root {
+    --bg: #fff8f0;
+    --surface: #ffffff;
+    --text: #3d2b1a;
+    --muted: #7a6148;
+    --line: #f0e2d2;
+    --accent: #e06520;
+    --accent-soft: #fff1e4;
+    --good: #2e7d32;
+    --good-soft: #eaf6ea;
+    --bad: #c62828;
+    --info-soft: #f1ecfa;
   }
-  .container { max-width: 800px; margin: 0 auto; padding: 48px 24px; }
-  .header { text-align: center; padding-bottom: 32px; border-bottom: 2px solid #FF8C42; margin-bottom: 40px; }
-  .logo { font-size: 28px; font-weight: 800; color: #3D2B1A; margin-bottom: 8px; }
-  .logo span { color: #FF8C42; }
-  .header p { color: #8B6E4E; font-size: 14px; }
-  h1 { font-size: 28px; font-weight: 700; color: #3D2B1A; margin-bottom: 8px; }
-  h2 { font-size: 20px; font-weight: 700; color: #3D2B1A; margin-top: 40px; margin-bottom: 12px; padding-left: 14px; border-left: 4px solid #FF8C42; }
-  h3 { font-size: 16px; font-weight: 600; color: #3D2B1A; margin-top: 20px; margin-bottom: 8px; }
-  p { color: #444; margin-bottom: 14px; line-height: 1.75; }
-  ul { padding-left: 24px; margin-bottom: 14px; }
-  ul li { color: #444; margin-bottom: 6px; line-height: 1.65; }
-  .highlight-box { background: #FFF8F0; border: 1px solid #FFD4A8; border-radius: 10px; padding: 16px 20px; margin: 20px 0; }
-  .highlight-box p { margin: 0; color: #6B4A1E; font-weight: 500; }
-  .kids-box { background: #F0FFF4; border: 1px solid #86EFAC; border-radius: 10px; padding: 16px 20px; margin: 20px 0; }
-  .kids-box p { margin: 0; color: #14532D; }
-  .free-box { background: #F0F9FF; border: 1px solid #7DD3FC; border-radius: 10px; padding: 16px 20px; margin: 20px 0; }
-  .free-box p { margin: 0; color: #075985; font-weight: 500; }
-  .contact-box { background: #FFF8F0; border: 1px solid #FF8C42; border-radius: 12px; padding: 24px; margin: 32px 0; }
-  .contact-box h3 { margin-top: 0; color: #FF8C42; }
-  .contact-box p { margin-bottom: 6px; }
-  .section-divider { border: none; border-top: 1px solid #F0E6D8; margin: 32px 0; }
-  .last-updated { background: #F9F9F9; border-radius: 8px; padding: 12px 16px; font-size: 13px; color: #888; margin-bottom: 32px; }
-  .toc { background: #FFF8F0; border-radius: 10px; padding: 20px 24px; margin-bottom: 40px; }
-  .toc h3 { margin-top: 0; color: #FF8C42; font-size: 15px; }
-  .toc ol { padding-left: 20px; margin: 0; }
-  .toc ol li { margin-bottom: 4px; font-size: 14px; }
-  .toc ol li a { color: #FF8C42; text-decoration: none; }
-  .badge { display: inline-block; background: #FF8C42; color: white; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 4px; margin-left: 6px; vertical-align: middle; letter-spacing: 0.5px; }
-  .badge.green { background: #22C55E; }
-  .badge.blue { background: #3B82F6; }
-  footer { text-align: center; padding: 32px 0 16px; border-top: 1px solid #F0E6D8; color: #8B6E4E; font-size: 13px; }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1612;
+      --surface: #261e18;
+      --text: #f3e8dc;
+      --muted: #c4ab92;
+      --line: #3a2e25;
+      --accent: #ff9a52;
+      --accent-soft: #33251a;
+      --good: #8fd694;
+      --good-soft: #1f2d20;
+      --bad: #ff8a80;
+      --info-soft: #2a2435;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 32px 16px 64px; }
+  header { text-align: center; margin-bottom: 28px; }
+  .app { font-size: 15px; font-weight: 700; color: var(--accent); letter-spacing: .02em; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 6px 0 10px; }
+  .meta { color: var(--muted); font-size: 14px; }
+  h2 {
+    font-size: 22px; line-height: 1.3; margin: 40px 0 12px;
+    padding-top: 8px; border-top: 1px solid var(--line);
+  }
+  h3 { font-size: 17px; margin: 22px 0 8px; }
+  p, li { overflow-wrap: anywhere; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  .card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 16px; padding: 16px 18px; margin: 16px 0;
+  }
+  .card.highlight { background: var(--accent-soft); border-color: transparent; }
+  .card.good { background: var(--good-soft); border-color: transparent; }
+  .card.info { background: var(--info-soft); border-color: transparent; }
+  .card p:first-child { margin-top: 0; }
+  .card p:last-child { margin-bottom: 0; }
+  nav ol { columns: 2; column-gap: 32px; padding-left: 22px; margin: 0; }
+  nav li { break-inside: avoid; }
+  @media (max-width: 560px) { nav ol { columns: 1; } h1 { font-size: 28px; } }
+  .table-scroll { overflow-x: auto; margin: 12px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 520px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { background: var(--accent-soft); font-weight: 700; }
+  .yes { color: var(--good); font-weight: 700; }
+  .no { color: var(--bad); font-weight: 700; }
+  .x-list { list-style: none; padding-left: 0; }
+  .x-list li::before { content: "✕"; color: var(--bad); font-weight: 700; margin-right: 10px; }
+  footer { margin-top: 48px; text-align: center; color: var(--muted); font-size: 14px; }
 </style>
 </head>
 <body>
-<div class="container">
+<div class="wrap">
 
-  <div class="header">
-    <div class="logo">Pehla<span>Akshar</span></div>
-    <p>Phonics Learning App for Children</p>
-  </div>
-
+<header>
+  <div class="app">ABCD Kids – Phonics Learning (Pehla Akshar)</div>
   <h1>Privacy Policy</h1>
-
-  <div class="last-updated">
-    <strong>Last Updated:</strong> July 18, 2026 &nbsp;&nbsp;|&nbsp;&nbsp;
-    <strong>Effective Date:</strong> July 18, 2026 &nbsp;&nbsp;|&nbsp;&nbsp;
-    <strong>Version:</strong> 1.0
-  </div>
-
-  <div class="free-box">
-    <p>🎁 <strong>100% Free App:</strong> PehlaAkshar is completely free to use. There are no subscriptions, no in-app purchases, no advertisements, and no login required. Simply install and start learning.</p>
-  </div>
-
-  <div class="highlight-box">
-    <p>⚠️ <strong>Important Notice:</strong> PehlaAkshar is an educational app designed for children aged 4–7 years. This app is intended to be used by children under the direct supervision of a parent or guardian. We take children's privacy very seriously and have designed our app to collect the absolute minimum data necessary.</p>
-  </div>
-
-  <div class="toc">
-    <h3>📋 Table of Contents</h3>
-    <ol>
-      <li><a href="#overview">Overview and Introduction</a></li>
-      <li><a href="#who-we-are">Who We Are — Contact Information</a></li>
-      <li><a href="#children">Special Provisions for Children's Privacy</a></li>
-      <li><a href="#data-collected">Information We Collect</a></li>
-      <li><a href="#data-not-collected">Information We Do NOT Collect</a></li>
-      <li><a href="#how-we-use">How We Use Information</a></li>
-      <li><a href="#data-sharing">How We Share Information</a></li>
-      <li><a href="#data-storage">Data Storage and Security</a></li>
-      <li><a href="#parental-rights">Parental Rights and Controls</a></li>
-      <li><a href="#third-party">Third-Party Services</a></li>
-      <li><a href="#data-retention">Data Retention</a></li>
-      <li><a href="#india-law">India — DPDPA Compliance</a></li>
-      <li><a href="#coppa">COPPA Compliance (US Users)</a></li>
-      <li><a href="#gdpr">GDPR Compliance (EU Users)</a></li>
-      <li><a href="#your-rights">Your Rights as a User</a></li>
-      <li><a href="#changes">Changes to This Policy</a></li>
-      <li><a href="#contact">Contact Us</a></li>
-    </ol>
-  </div>
-
-  <hr class="section-divider">
-
-  <h2 id="overview">1. Overview and Introduction</h2>
-  <p>Welcome to PehlaAkshar ("we," "us," "our," or "the App"). PehlaAkshar is a completely free phonics-based early reading application developed to help children aged 4 to 7 years learn to read using the proven Jolly Phonics methodology.</p>
-  <p>This Privacy Policy explains how we collect, use, store, share, and protect information when you use our mobile application available on Google Play Store and Apple App Store.</p>
-  <p><strong>PehlaAkshar requires no account creation, no login, no registration, and no personal information to use. The app works fully offline after installation.</strong></p>
-  <p>By downloading, installing, or using PehlaAkshar, you (the parent or legal guardian) agree to the practices described in this Privacy Policy. If you do not agree with this policy, please do not use the App.</p>
-
-  <hr class="section-divider">
-
-  <h2 id="who-we-are">2. Who We Are — Contact Information</h2>
-  <p><strong>App Name:</strong> PehlaAkshar</p>
-  <p><strong>Developer/Company:</strong> Xaylon Labs Private Limited</p>
-  <p><strong>Address:</strong> Ahmedabad, Gujarat, India</p>
-  <p><strong>Email:</strong> privacy@pehlaakshar.in</p>
-  <p><strong>Support Email:</strong> support@pehlaakshar.in</p>
-  <p><strong>Website:</strong> www.pehlaakshar.in</p>
-  <p>For any privacy-related questions, requests, or concerns, please contact us at the email address above. We will respond to all privacy inquiries within 30 days.</p>
-
-  <hr class="section-divider">
-
-  <h2 id="children">3. Special Provisions for Children's Privacy <span class="badge">IMPORTANT</span></h2>
-
-  <div class="kids-box">
-    <p>🛡️ <strong>Our Commitment:</strong> PehlaAkshar is committed to protecting the privacy of children. We have designed our app to store only what is absolutely necessary for the learning experience — and everything stays on your device.</p>
-  </div>
-
-  <h3>3.1 Age of Users</h3>
-  <p>PehlaAkshar is designed for children aged 4 to 7 years. The App should be downloaded, installed, and set up by a parent or legal guardian. Children do not independently create accounts or provide any personal information to us.</p>
-
-  <h3>3.2 Parental Consent</h3>
-  <p>By using this App, the parent or legal guardian provides consent for the storage of the child's first name and age on the device only, and the storage of the child's learning progress on the device only. No information is transmitted to our servers.</p>
-
-  <h3>3.3 No Advertising to Children</h3>
-  <p>PehlaAkshar contains absolutely no advertisements — no banner ads, no video ads, no interstitial ads, no rewarded ads. There are no third-party advertising SDKs in the app. We will never show advertisements to children.</p>
-
-  <h3>3.4 No Login or Account Required</h3>
-  <p>PehlaAkshar does not require any account creation, email address, phone number, or login of any kind. A parent simply enters the child's first name and age during setup — this information never leaves the device.</p>
-
-  <h3>3.5 No Social Features</h3>
-  <p>PehlaAkshar does not include any social networking features, chat, user-generated content sharing, or any feature that would allow children to interact with strangers or share personal information publicly.</p>
-
-  <hr class="section-divider">
-
-  <h2 id="data-collected">4. Information We Collect</h2>
-
-  <div class="free-box">
-    <p>📱 <strong>Everything stays on your device.</strong> PehlaAkshar stores data only locally on your device. We do not have servers that receive or store your child's information under normal app operation.</p>
-  </div>
-
-  <h3>4.1 Information Stored Locally on Your Device Only</h3>
-  <p>The following information is stored <strong>only on your device</strong> and is never transmitted to us or any third party:</p>
-  <ul>
-    <li><strong>Child's first name</strong> — entered by parent during setup, used only to personalize the experience (e.g., "Hello, Arjun!")</li>
-    <li><strong>Child's age</strong> — entered by parent to confirm age-appropriate use</li>
-    <li><strong>Avatar selection</strong> — the emoji or character selected during setup</li>
-    <li><strong>Learning progress</strong> — which lessons have been completed, stars earned, current streak, lesson history</li>
-    <li><strong>App preferences</strong> — settings choices made within the app</li>
-  </ul>
-
-  <h3>4.2 Anonymous Crash Reports</h3>
-  <p>If the app crashes, your device's operating system may generate an anonymous crash report. This contains only technical information (device type, OS version, app version, error details). It does not include any personal information about the child or parent. This is standard behavior on all mobile apps and is handled by Google Play / Apple App Store infrastructure.</p>
-
-  <h3>4.3 Support Communications</h3>
-  <p>If you contact us for support via email, we collect your email address and the details you provide. This is used only to respond to your inquiry and is deleted after the issue is resolved.</p>
-
-  <hr class="section-divider">
-
-  <h2 id="data-not-collected">5. Information We Do NOT Collect <span class="badge green">Privacy First</span></h2>
-  <p>PehlaAkshar does <strong>NOT</strong> collect any of the following:</p>
-  <ul>
-    <li>❌ Email address, phone number, or any contact details from users</li>
-    <li>❌ Last name or full name of the child or parent</li>
-    <li>❌ Location data or GPS coordinates</li>
-    <li>❌ Photos, images, or videos</li>
-    <li>❌ Voice recordings (all audio is local to device only)</li>
-    <li>❌ Device contacts</li>
-    <li>❌ Browsing history or in-app behavior analytics</li>
-    <li>❌ Biometric data of any kind</li>
-    <li>❌ Health or medical information</li>
-    <li>❌ Advertising identifiers (IDFA / GAID / any ad ID)</li>
-    <li>❌ Social media profiles</li>
-    <li>❌ Device identifiers (IMEI, MAC address)</li>
-    <li>❌ Payment or financial information of any kind</li>
-    <li>❌ Any information from third-party data brokers</li>
-    <li>❌ Any information requiring login or account creation</li>
-  </ul>
-
-  <hr class="section-divider">
-
-  <h2 id="how-we-use">6. How We Use Information</h2>
-  <p>The very limited information we handle is used only for:</p>
-  <ul>
-    <li><strong>Personalization:</strong> To display the child's name and avatar within the app on their device</li>
-    <li><strong>Progress Tracking:</strong> To remember which lessons the child has completed so they can continue from where they left off</li>
-    <li><strong>Motivation Features:</strong> To show streak counts, stars earned, and group achievements</li>
-    <li><strong>App Stability:</strong> Anonymous crash data to fix bugs and improve the app</li>
-    <li><strong>Customer Support:</strong> To respond to questions from parents who contact us</li>
-  </ul>
-  <p>We do not use any information for:</p>
-  <ul>
-    <li>❌ Marketing or advertising of any kind</li>
-    <li>❌ Profiling or behavioral analysis</li>
-    <li>❌ Selling or sharing with third parties</li>
-    <li>❌ Training AI or machine learning models on user data</li>
-    <li>❌ Analytics platforms that track individual users</li>
-  </ul>
-
-  <hr class="section-divider">
-
-  <h2 id="data-sharing">7. How We Share Information</h2>
-  <p><strong>We do not sell, rent, or trade any personal information about children or parents to any third parties. Period.</strong></p>
-  <p>Since the app operates fully offline and stores data only on your device, there is no personal data being transmitted to us in the first place.</p>
-
-  <h3>7.1 Legal Requirements</h3>
-  <p>We may disclose information if required by applicable law, court order, or governmental authority, or to protect the safety of any person.</p>
-
-  <h3>7.2 Business Transfers</h3>
-  <p>In the event of a merger, acquisition, or sale of assets, we will notify users before any change in data handling practices takes effect.</p>
-
-  <h3>7.3 App Store Platforms</h3>
-  <p>By downloading the app, you interact with Google Play Store or Apple App Store, which may collect standard distribution data (download counts, device type) as per their own privacy policies. We do not control or receive personal information through this process.</p>
-
-  <hr class="section-divider">
-
-  <h2 id="data-storage">8. Data Storage and Security</h2>
-
-  <h3>8.1 Fully Local Storage</h3>
-  <p>All child data (name, age, avatar, progress, stars, streak) is stored exclusively on the user's device using secure local storage. This data never leaves the device during normal app operation. There are no PehlaAkshar servers receiving this data.</p>
-
-  <h3>8.2 Security Measures</h3>
-  <ul>
-    <li>All local data is stored in encrypted device storage (Hive database)</li>
-    <li>The app functions fully offline — no internet connection required for core features</li>
-    <li>No passwords or sensitive credentials are stored</li>
-    <li>We follow secure coding best practices</li>
-  </ul>
-
-  <h3>8.3 Data Breach Notification</h3>
-  <p>Since we do not store personal data on our servers, the risk of a server-side data breach is eliminated. In the unlikely event of any security incident affecting users, we will notify affected parties within 72 hours as required by applicable law.</p>
-
-  <hr class="section-divider">
-
-  <h2 id="parental-rights">9. Parental Rights and Controls</h2>
-
-  <h3>9.1 Right to Access</h3>
-  <p>All data stored about your child is visible directly within the app in the Parent Dashboard section. There is no hidden data.</p>
-
-  <h3>9.2 Right to Delete</h3>
-  <p>You can delete all stored data about your child at any time by:</p>
-  <ul>
-    <li>Going to Settings within the app and selecting "Delete Child Profile"</li>
-    <li>Uninstalling the app — this permanently removes all locally stored data from your device</li>
-    <li>Contacting us at privacy@pehlaakshar.in for any assistance</li>
-  </ul>
-
-  <h3>9.3 Right to Correct</h3>
-  <p>You can update your child's name, age, or avatar at any time through the app settings.</p>
-
-  <h3>9.4 Parental Controls</h3>
-  <p>We recommend parents use device-level screen time controls to manage how long their child uses the app each day.</p>
-
-  <hr class="section-divider">
-
-  <h2 id="third-party">10. Third-Party Services</h2>
-
-  <div class="highlight-box">
-    <p>📢 <strong>Minimal Third-Party Involvement:</strong> PehlaAkshar does not integrate any third-party analytics SDKs, advertising SDKs, social login SDKs, or tracking tools. The app is deliberately kept clean of unnecessary third-party dependencies.</p>
-  </div>
-
-  <h3>10.1 Google Play Store / Apple App Store</h3>
-  <p>Used only for app distribution. These platforms operate under their own privacy policies. We do not receive personal user data through app distribution.</p>
-
-  <h3>10.2 Device Operating System</h3>
-  <p>Standard device services (audio playback, local storage, screen display) are used as provided by Android/iOS. No additional tracking or analytics frameworks are included.</p>
-
-  <hr class="section-divider">
-
-  <h2 id="data-retention">11. Data Retention</h2>
-  <p>Since all data is stored locally on your device, it is retained only as long as the app is installed on that device. When you uninstall the app, all data is permanently and automatically deleted.</p>
-  <p>We do not retain any personal data on our servers because we do not receive it in the first place.</p>
-  <p>Support emails are retained for up to 1 year to help resolve follow-up issues, then permanently deleted.</p>
-
-  <hr class="section-divider">
-
-  <h2 id="india-law">12. India — Digital Personal Data Protection Act (DPDPA) Compliance <span class="badge">India</span></h2>
-  <p>PehlaAkshar complies with India's Digital Personal Data Protection Act, 2023 (DPDPA) and the Digital Personal Data Protection Rules, 2025.</p>
-
-  <h3>12.1 Children's Data Under DPDPA</h3>
-  <p>Under DPDPA, "child" means any person under 18 years of age. Our approach to children's data:</p>
-  <ul>
-    <li>All child data is stored only on the parent's device — no server-side processing</li>
-    <li>No tracking, behavioral monitoring, or targeted advertising directed at children</li>
-    <li>No profiling of children whatsoever</li>
-    <li>Data is processed only for the educational purpose of the app</li>
-    <li>Parents can delete all data at any time by uninstalling the app</li>
-  </ul>
-
-  <h3>12.2 Your Rights Under DPDPA</h3>
-  <ul>
-    <li>Right to access information about personal data being processed</li>
-    <li>Right to correction and erasure of personal data</li>
-    <li>Right to grievance redressal</li>
-  </ul>
-
-  <h3>12.3 Grievance Officer</h3>
-  <p>As required under DPDPA, our designated Grievance Officer can be contacted at:</p>
-  <p><strong>Email:</strong> grievance@pehlaakshar.in</p>
-  <p><strong>Response time:</strong> Within 30 days of receiving a complaint</p>
-
-  <hr class="section-divider">
-
-  <h2 id="coppa">13. COPPA Compliance (United States Users) <span class="badge">US</span></h2>
-  <p>PehlaAkshar complies with the Children's Online Privacy Protection Act (COPPA) for users in the United States.</p>
-
-  <h3>13.1 Our COPPA Compliance</h3>
-  <ul>
-    <li>We do not collect personal information from children that is transmitted to our servers</li>
-    <li>All data is stored locally on the device only</li>
-    <li>We do not display advertising to children</li>
-    <li>We do not share any child data with third parties</li>
-    <li>Parents can review, delete, and prevent further collection of their child's information at any time</li>
-    <li>No account registration or email is required from children or parents</li>
-  </ul>
-
-  <h3>13.2 Parental Rights Under COPPA</h3>
-  <p>Parents of children under 13 in the US have the right to:</p>
-  <ul>
-    <li>Review personal information stored about their child (visible in app)</li>
-    <li>Request deletion (uninstall app or contact us)</li>
-    <li>Refuse further data collection (uninstall app)</li>
-  </ul>
-  <p>Contact us at privacy@pehlaakshar.in with subject line "COPPA Request" for any assistance.</p>
-
-  <hr class="section-divider">
-
-  <h2 id="gdpr">14. GDPR Compliance (European Union Users) <span class="badge blue">EU</span></h2>
-  <p>For users in the European Union or European Economic Area, the General Data Protection Regulation (GDPR) applies.</p>
-
-  <h3>14.1 Legal Basis</h3>
-  <p>Since we collect no personal data on our servers, our legal basis for the minimal local processing is consent of the parent during app setup.</p>
-
-  <h3>14.2 Your GDPR Rights</h3>
-  <ul>
-    <li>Right of access (Article 15) — all data visible in app</li>
-    <li>Right to rectification (Article 16) — editable in app settings</li>
-    <li>Right to erasure (Article 17) — uninstall app or contact us</li>
-    <li>Right to restriction of processing (Article 18)</li>
-    <li>Right to object (Article 21)</li>
-  </ul>
-  <p>Contact us at privacy@pehlaakshar.in to exercise any GDPR rights. We will respond within 30 days.</p>
-
-  <hr class="section-divider">
-
-  <h2 id="your-rights">15. Your Rights as a User</h2>
-  <p>Regardless of your location, you have the following rights:</p>
-  <ul>
-    <li><strong>Transparency:</strong> Know what data is stored and why</li>
-    <li><strong>Access:</strong> View all data in the Parent Dashboard within the app</li>
-    <li><strong>Correction:</strong> Update child's name, age, or avatar in settings</li>
-    <li><strong>Deletion:</strong> Delete all data by uninstalling the app or using in-app delete option</li>
-    <li><strong>Complaint:</strong> Lodge a complaint with your local data protection authority</li>
-  </ul>
-
-  <hr class="section-divider">
-
-  <h2 id="changes">16. Changes to This Privacy Policy</h2>
-  <p>We may update this Privacy Policy from time to time. When we make significant changes, we will update the "Last Updated" date and display a notice within the App. We encourage you to review this policy periodically.</p>
-
-  <hr class="section-divider">
-
-  <h2 id="contact">17. Contact Us</h2>
-  <div class="contact-box">
-    <h3>📬 Get in Touch</h3>
-    <p><strong>App:</strong> PehlaAkshar</p>
-    <p><strong>Developer:</strong> Xaylon Labs Private Limited</p>
-    <p><strong>Address:</strong> Ahmedabad, Gujarat, India</p>
-    <p><strong>Privacy Inquiries:</strong> privacy@pehlaakshar.in</p>
-    <p><strong>General Support:</strong> support@pehlaakshar.in</p>
-    <p><strong>Grievance Officer (India/DPDPA):</strong> grievance@pehlaakshar.in</p>
-    <p><strong>COPPA Requests (US):</strong> privacy@pehlaakshar.in (Subject: "COPPA Request")</p>
-    <p><strong>Response Time:</strong> Within 30 days for all privacy requests</p>
-  </div>
-
-  <div class="highlight-box">
-    <p>🔒 <strong>Our Privacy Promise:</strong> PehlaAkshar will never sell your child's data. We will never show advertisements to your child. We will never track your child's behavior. No login. No account. No servers receiving your data. Your child's learning journey stays on your device — and belongs to your family alone.</p>
-  </div>
-
-  <hr class="section-divider">
-
-  <footer>
-    <p>© 2026 Xaylon Labs Private Limited. All rights reserved.</p>
-    <p style="margin-top:8px;">PehlaAkshar — Free Phonics Learning App for Children</p>
-    <p style="margin-top:8px; font-size:12px; color:#BFA080;">This Privacy Policy was last reviewed and updated on July 18, 2026.</p>
-  </footer>
+  <div class="meta">Version 1.1 &nbsp;|&nbsp; Last updated: October 29, 2026 &nbsp;|&nbsp; Effective: October 29, 2026</div>
+</header>
+
+<div class="card highlight">
+  <p><strong>The short version.</strong> ABCD Kids (also called Pehla Akshar) is a free phonics app for children aged 4–7. It has no ads, no in-app purchases, no login and no account. Your child's name and learning progress stay on your device. To improve the lessons, the app sends <strong>anonymous usage statistics</strong> (for example, "lesson 3 was finished") to Google Firebase. These statistics never include your child's name, and they are never used for advertising.</p>
+</div>
+
+<div class="card">
+  <p><strong>What changed in version 1.1 (October 29, 2026):</strong> the app now uses Google Firebase Analytics for anonymous usage statistics and Firebase Cloud Messaging for optional learning reminders. This policy explains exactly what that means. We also corrected the sections on deleting and editing data so they match how the app works today.</p>
+</div>
+
+<nav class="card" aria-label="Contents">
+  <p><strong>Contents</strong></p>
+  <ol>
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#who">Who we are</a></li>
+    <li><a href="#children">Children's privacy</a></li>
+    <li><a href="#device">Data kept on your device</a></li>
+    <li><a href="#analytics">Anonymous usage statistics</a></li>
+    <li><a href="#notifications">Learning reminders</a></li>
+    <li><a href="#not-collected">What we never collect</a></li>
+    <li><a href="#use">How we use information</a></li>
+    <li><a href="#sharing">Sharing</a></li>
+    <li><a href="#third-party">Third-party services</a></li>
+    <li><a href="#security">Storage and security</a></li>
+    <li><a href="#retention">Data retention</a></li>
+    <li><a href="#rights">Your rights and choices</a></li>
+    <li><a href="#dpdpa">India (DPDPA)</a></li>
+    <li><a href="#coppa">United States (COPPA)</a></li>
+    <li><a href="#gdpr">EU / UK (GDPR)</a></li>
+    <li><a href="#summary">Summary table</a></li>
+    <li><a href="#changes">Changes to this policy</a></li>
+    <li><a href="#contact">Contact us</a></li>
+  </ol>
+</nav>
+
+<h2 id="overview">1. Overview</h2>
+<p>This Privacy Policy explains what information ABCD Kids – Phonics Learning (Pehla Akshar) ("the App", "we", "us") handles, why it is handled and what choices you have. It applies to the App on Google Play and the Apple App Store.</p>
+<p>The App teaches children to read with synthetic phonics, which means learning letter sounds first. It is meant to be set up by a parent or guardian and used by children under their supervision.</p>
+<p>By installing or using the App, you (the parent or legal guardian) agree to this policy. If you do not agree, please do not use the App.</p>
+
+<h2 id="who">2. Who we are</h2>
+<p><strong>Developer:</strong> Xaylon Labs Private Limited, Ahmedabad, Gujarat, India<br>
+<strong>Privacy questions:</strong> <a href="mailto:privacy@pehlaakshar.in">privacy@pehlaakshar.in</a><br>
+<strong>Support:</strong> <a href="mailto:support@pehlaakshar.in">support@pehlaakshar.in</a><br>
+<strong>Grievance Officer (India):</strong> <a href="mailto:grievance@pehlaakshar.in">grievance@pehlaakshar.in</a><br>
+<strong>Website:</strong> <a href="https://www.pehlaakshar.in">www.pehlaakshar.in</a></p>
+<p>We reply to every privacy request within 30 days.</p>
+
+<h2 id="children">3. Children's privacy</h2>
+<ul>
+  <li><strong>No ads.</strong> There are no banner, video, interstitial or rewarded ads, and no advertising SDKs.</li>
+  <li><strong>No purchases.</strong> The App is completely free, with no subscriptions or in-app purchases.</li>
+  <li><strong>No account or login.</strong> We never ask for an email address, phone number or password.</li>
+  <li><strong>No social features.</strong> There is no chat, no public profile and no way to contact strangers.</li>
+  <li><strong>No advertising ID.</strong> The App is built so it cannot read the device's advertising ID, and ad personalization is turned off.</li>
+  <li><strong>The name stays on the device.</strong> The child's name is optional. If you enter one, it is only shown inside the App and is never sent to us or anyone else.</li>
+</ul>
+<p>The App follows Google Play's Families Policy.</p>
+
+<h2 id="device">4. Data kept only on your device</h2>
+<p>The following is stored in the App's private storage on your device. It is <strong>not</strong> sent to us or to any third party:</p>
+<ul>
+  <li><strong>Child's name</strong> (optional). If you leave it empty, the App uses a nickname based on the chosen animal, such as "Little Tiger".</li>
+  <li><strong>Child's age</strong> and <strong>chosen animal avatar</strong></li>
+  <li><strong>Learning progress:</strong> completed lessons, stars, streak, and the step your child was on so the next lesson can resume</li>
+  <li><strong>App settings</strong>, such as whether the notification permission has already been asked for</li>
+</ul>
+<p>If you use the Share button on a milestone card, your phone's share sheet opens and <em>you</em> choose where to send it. We do not receive what you share.</p>
+
+<h2 id="analytics">5. Anonymous usage statistics (Google Firebase Analytics)</h2>
+<p>To learn which lessons work and where children get stuck, the App uses <strong>Google Analytics for Firebase</strong>. This is what it sends:</p>
+<div class="table-scroll">
+<table>
+  <thead><tr><th>Information</th><th>Examples</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td>App activity</td><td>Screens opened; lesson started, lesson part finished, lesson finished; game started or finished; story page viewed; tracing letter finished; star earned; Parent Dashboard opened</td><td>To see which lessons and games children finish and where they stop, so we can improve them</td></tr>
+    <tr><td>Learning level</td><td>Child's age in years (4–8), current lesson and group number, number of lessons completed, chosen animal avatar</td><td>To check that lessons suit each age group</td></tr>
+    <tr><td>Random app IDs</td><td>An app-instance ID and a Firebase installation ID, created at random for each install</td><td>To count users and sessions without knowing who anyone is</td></tr>
+    <tr><td>Device and app details</td><td>Device model, operating system version, app version, language, install source (e.g. Google Play)</td><td>To find and fix problems on particular devices or versions</td></tr>
+    <tr><td>Approximate location</td><td>Country or city, which Google works out from a masked (shortened) IP address. GPS is never used.</td><td>To understand which regions use the App</td></tr>
+  </tbody>
+</table>
+</div>
+<div class="card good">
+  <p><strong>What these statistics never include:</strong> the child's name, the parent's name, an email address, a phone number, precise (GPS) location, photos, voice recordings or the advertising ID. The random IDs are not linked to any name or account, and they reset if you uninstall and reinstall the App.</p>
+</div>
+<p>We have turned off Firebase's advertising features: ad storage, ad personalization and ad user data are all disabled, and Google signals is not enabled. We do not use these statistics to profile any individual child, or for marketing or advertising.</p>
+
+<h2 id="notifications">6. Learning reminders (Firebase Cloud Messaging)</h2>
+<p>The App can send gentle reminders, such as "Today's sound is ready!". It only asks for notification permission <strong>after your child finishes their first lesson</strong>, never when the App is first opened. To deliver reminders, Firebase Cloud Messaging uses a random device token and the app version. Reminders are optional: tap "Don't allow", or turn them off at any time in your phone's Settings → Apps → ABCD Kids → Notifications.</p>
+
+<h2 id="not-collected">7. What we never collect</h2>
+<ul class="x-list">
+  <li>The child's name, last name or full name (it stays on the device)</li>
+  <li>Email address, phone number or other contact details through the App</li>
+  <li>Precise or GPS location</li>
+  <li>Photos, videos or camera access</li>
+  <li>Voice or microphone recordings (all audio is played from inside the App)</li>
+  <li>Device contacts, files or browsing history</li>
+  <li>Advertising identifiers (Google Advertising ID / IDFA)</li>
+  <li>Hardware identifiers such as IMEI, serial number or MAC address</li>
+  <li>Payment or financial information</li>
+  <li>Health, biometric or social media information</li>
+  <li>Information from data brokers</li>
+</ul>
+
+<h2 id="use">8. How we use information</h2>
+<ul>
+  <li><strong>Learning experience:</strong> to show your child's name and avatar, remember progress and resume lessons (on the device only)</li>
+  <li><strong>Improving the App:</strong> anonymous, combined statistics on which lessons and games are finished and where children stop</li>
+  <li><strong>Reliability:</strong> to find problems that affect certain devices or app versions</li>
+  <li><strong>Reminders:</strong> only if you allow notifications</li>
+  <li><strong>Support:</strong> to answer you if you email us</li>
+</ul>
+<p>We <strong>never</strong> use information for advertising, marketing to children, profiling, selling data, or training AI models.</p>
+
+<h2 id="sharing">9. Sharing</h2>
+<p>We do not sell, rent or trade any information about children or parents.</p>
+<ul>
+  <li><strong>Service providers:</strong> Google processes the anonymous statistics and reminder tokens <em>on our behalf</em> (see section 10). Google may not use this data for its own advertising.</li>
+  <li><strong>Legal requirements:</strong> we may disclose information if the law, a court order or a government authority requires it, or to protect someone's safety.</li>
+  <li><strong>Business transfers:</strong> if Xaylon Labs is merged or acquired, we will tell you before any change to how data is handled.</li>
+</ul>
+
+<h2 id="third-party">10. Third-party services</h2>
+<div class="table-scroll">
+<table>
+  <thead><tr><th>Service</th><th>What it does</th><th>Privacy policy</th></tr></thead>
+  <tbody>
+    <tr><td>Google Analytics for Firebase</td><td>Anonymous usage statistics (section 5)</td><td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy</a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></td></tr>
+    <tr><td>Firebase Cloud Messaging</td><td>Optional learning reminders (section 6)</td><td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy</a></td></tr>
+    <tr><td>Google Play (in-app updates)</td><td>Tells you when a newer version is available on Google Play (Android only)</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></td></tr>
+    <tr><td>Google Play / Apple App Store</td><td>App download and distribution</td><td>Their own privacy policies</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Firebase encrypts this data in transit (HTTPS/TLS). The App contains no advertising, social-login or other tracking SDKs.</p>
+
+<h2 id="security">11. Storage and security</h2>
+<ul>
+  <li>Data on the device is kept in the App's private storage, which other apps cannot read.</li>
+  <li>Data sent to Firebase is encrypted in transit and stored on Google's secure infrastructure.</li>
+  <li>No passwords or payment details are ever stored.</li>
+  <li>Lessons work offline. An internet connection is only used for statistics, reminders and update checks.</li>
+</ul>
+<p>If a security incident ever affects users, we will notify affected people and the relevant authorities as required by law.</p>
+
+<h2 id="retention">12. Data retention</h2>
+<ul>
+  <li><strong>On your device:</strong> kept until you uninstall the App or clear its data.</li>
+  <li><strong>Anonymous statistics (Firebase Analytics):</strong> event-level data is automatically deleted after <strong>2 months</strong>. Combined totals, such as "120 lessons finished this week", may be kept longer because they cannot identify anyone.</li>
+  <li><strong>Reminder tokens:</strong> stop working when the App is uninstalled and are then removed by Firebase.</li>
+  <li><strong>Support emails:</strong> kept for up to 1 year, then deleted.</li>
+</ul>
+
+<h2 id="rights">13. Your rights and choices</h2>
+<ul>
+  <li><strong>See the data:</strong> your child's progress is shown in the App's Grown-ups (Parent Dashboard) section.</li>
+  <li><strong>Delete data on the device:</strong> uninstall the App, or go to Android Settings → Apps → ABCD Kids → Storage → Clear storage. This permanently deletes the name, age, avatar and progress.</li>
+  <li><strong>Reset the statistics ID:</strong> uninstalling and reinstalling the App creates a new random ID that is not connected to the old one.</li>
+  <li><strong>Ask us to delete statistics:</strong> email <a href="mailto:privacy@pehlaakshar.in">privacy@pehlaakshar.in</a>. The statistics are not linked to a name, so we may need the approximate install date and device model to find them. In any case, they are deleted automatically after 2 months.</li>
+  <li><strong>Stop reminders:</strong> turn off notifications in your phone's settings.</li>
+  <li><strong>Stop all collection:</strong> uninstall the App.</li>
+  <li><strong>Change the name, age or avatar:</strong> clear the App's storage as described above and set it up again.</li>
+  <li><strong>Complain:</strong> you can contact your local data protection authority at any time.</li>
+</ul>
+
+<h2 id="dpdpa">14. India — Digital Personal Data Protection Act, 2023 (DPDPA)</h2>
+<p>We follow the DPDPA and the Digital Personal Data Protection Rules, 2025. Under the DPDPA a "child" is anyone under 18.</p>
+<ul>
+  <li>The child's name and progress are processed only on the parent's device.</li>
+  <li>Only anonymous, non-identifying usage statistics are processed by our service provider (Google), to improve the App.</li>
+  <li>We do not track children's behavior for profiling, and we never target advertising at children.</li>
+  <li>You can access, correct or erase data as described in section 13, and raise a grievance with our Grievance Officer at <a href="mailto:grievance@pehlaakshar.in">grievance@pehlaakshar.in</a> (reply within 30 days).</li>
+</ul>
+
+<h2 id="coppa">15. United States — COPPA</h2>
+<p>We do not collect the child's name, contact details or any other information that identifies a child. The random IDs are used only to support the App's internal operations: counting usage, analytics to improve the App, and reminders. They are never used for behavioral advertising or to build a profile of a child. Ad features in Firebase are disabled. Parents can review progress in the App, delete data at any time (section 13), and contact <a href="mailto:privacy@pehlaakshar.in">privacy@pehlaakshar.in</a> with the subject "COPPA Request".</p>
+
+<h2 id="gdpr">16. EU / UK — GDPR</h2>
+<p>Data on the device is processed for the App to work, with the parent's consent given at setup. Anonymous usage statistics are processed on the basis of our legitimate interest in improving an educational app for children, with ad features turned off and a short retention period. You have the right to access, correct, erase, restrict and object to processing, and to complain to your supervisory authority. Email <a href="mailto:privacy@pehlaakshar.in">privacy@pehlaakshar.in</a> and we will reply within 30 days.</p>
+
+<h2 id="summary">17. Summary table</h2>
+<p>This matches the "Data safety" section of our Google Play listing.</p>
+<div class="table-scroll">
+<table>
+  <thead><tr><th>Data type</th><th>Collected</th><th>Shared with third parties</th><th>Purpose</th></tr></thead>
+  <tbody>
+    <tr><td>Approximate location (from masked IP)</td><td class="yes">Yes</td><td class="no">No</td><td>Analytics</td></tr>
+    <tr><td>App interactions (screens, lessons, games)</td><td class="yes">Yes</td><td class="no">No</td><td>Analytics</td></tr>
+    <tr><td>Device or other IDs (random app IDs, reminder token)</td><td class="yes">Yes</td><td class="no">No</td><td>Analytics, App functionality</td></tr>
+    <tr><td>Other info (child's age in years)</td><td class="yes">Yes</td><td class="no">No</td><td>Analytics</td></tr>
+    <tr><td>Name, email, phone, precise location, photos, audio, contacts, payments, advertising ID</td><td class="no">No</td><td class="no">No</td><td>—</td></tr>
+  </tbody>
+</table>
+</div>
+<p>All collected data is encrypted in transit, and you can ask us to delete it (section 13).</p>
+
+<h2 id="changes">18. Changes to this policy</h2>
+<p>When we update this policy, we change the "Last updated" date at the top. For important changes, we also tell you in the App's release notes or inside the App. Please check this page from time to time.</p>
+
+<h2 id="contact">19. Contact us</h2>
+<div class="card info">
+  <p><strong>Xaylon Labs Private Limited</strong>, Ahmedabad, Gujarat, India<br>
+  Privacy: <a href="mailto:privacy@pehlaakshar.in">privacy@pehlaakshar.in</a><br>
+  Support: <a href="mailto:support@pehlaakshar.in">support@pehlaakshar.in</a><br>
+  Grievance Officer (India): <a href="mailto:grievance@pehlaakshar.in">grievance@pehlaakshar.in</a><br>
+  COPPA requests (US): <a href="mailto:privacy@pehlaakshar.in?subject=COPPA%20Request">privacy@pehlaakshar.in</a> (subject: "COPPA Request")<br>
+  Reply time: within 30 days</p>
+</div>
+
+<div class="card good">
+  <p><strong>Our promise:</strong> we will never sell your child's data, never show ads to your child, and never send your child's name off your device. We only use anonymous statistics to make the lessons better.</p>
+</div>
+
+<footer>
+  © 2026 Xaylon Labs Private Limited · ABCD Kids – Phonics Learning (Pehla Akshar)
+</footer>
 
 </div>
 </body>
